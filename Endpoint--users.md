@@ -7,8 +7,8 @@ Returns all users, response:
   "data": [
     {
       "id": 2,
-      "full_name": "Marcin Siepetowski",
-      "email": "marcin.siepetowski@netguru.pl"
+      "full_name": "Joe Doe",
+      "email": "joe.doe@mail.com"
     }
   ]
 }
