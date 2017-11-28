@@ -13,7 +13,7 @@ Returns all matches, response:
       },
       "player1_score": 2,
       "player1": {
-        "id": 2,
+        "id": 1,
         "full_name": "Jane Doe",
         "email": "jane.doe@mail.com"
       },
