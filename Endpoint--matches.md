@@ -23,3 +23,12 @@ Returns all matches, response:
   ]
 }
 ```
+
+`POST /api/v1/matches`
+Creates a Game Match based on params:
+```
+player1:
+score1:
+player2:
+score2:
+```
